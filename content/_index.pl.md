@@ -13,14 +13,14 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-11-28
+  updated = 2026-11-29
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Wiato o trzech ścianach", text = "chroń nas przed deszczem.", strong = true },
-    { lead = "Kropli nad drugim siedzeniem", text = "bądź zostawiona w spokoju.", strong = true },
-    { lead = "Tęczo, trzymająca dystans", text = "towarzysz nam.", strong = true },
+    { lead = "Pierścieniu burrito", text = "trzymaj swoje miejsce.", strong = true },
+    { lead = "Dziesiąte, za krawędzią kadru", text = "bądź niepoliczone.", strong = true },
+    { lead = "Taco, miejsca stojące", text = "trzymaj Go.", strong = true },
   ]
 
 [[panels]]
@@ -37,13 +37,13 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-11-28
+  updated = 2026-11-29
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Sb", text = "Towarzysząca Tęcza" },
     { lead = "Pn", text = "Złożona Serwetka" },
     { lead = "Cz", text = "Zimna Filiżanka" },
+    { lead = "Sb", text = "Ugnieciony Koc" },
   ]
-  note = 'jeszcze jedno, na koniec'
+  note = 'nareszcie koc'
 +++
