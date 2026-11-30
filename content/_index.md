@@ -31,35 +31,35 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-11-29
+  updated = 2026-11-30
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The ring of burritos", text = "keep your place.", strong = true },
-    { lead = "The tenth, beyond the edge", text = "be uncounted.", strong = true },
-    { lead = "The taco, standing room", text = "hold Him.", strong = true },
+    { lead = "The napkin, folded in four", text = "wait on the knee.", strong = true },
+    { lead = "The last bite", text = "be the only one.", strong = true },
+    { lead = "The sauce, to the wrist", text = "be unhurried.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-11-24
+  updated = 2026-11-30
   title = 'Signs & Wonders This Week'
   lines = [
-    { text = "One (1) name, called three times from the hall, noted on the landing, not answered" },
-    { text = "One (1) tin, opened in the kitchen, answered from the far end of the house in four seconds" },
-    { text = "One (1) drawer, shut and not opened, awaiting its day" },
-    { text = "One (1) sunbeam, due Thursday, already on the floor and being stood beside" },
-    { text = "One (1) rainbow, still attending, still not told" },
+    { text = "One (1) napkin, folded in four, kept on a knee for six stops, unused" },
+    { text = "One (1) wrist, sauced, and left to the sauce" },
+    { text = "One (1) glass, moved inward by a thumb's width, undisturbed" },
+    { text = "One (1) towel, taken up at four, floor paler beneath" },
+    { text = "One (1) rooster, not asked, looked at us again" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-11-29
+  updated = 2026-11-30
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Mon", text = "the Folded Napkin" },
+    { lead = "Mon", text = "the Folded Napkin", strong = true },
     { lead = "Thu", text = "the Cold Cup" },
     { lead = "Sat", text = "the Kneaded Blanket" },
   ]

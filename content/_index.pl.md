@@ -13,35 +13,35 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-11-29
+  updated = 2026-11-30
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Pierścieniu burrito", text = "trzymaj swoje miejsce.", strong = true },
-    { lead = "Dziesiąte, za krawędzią kadru", text = "bądź niepoliczone.", strong = true },
-    { lead = "Taco, miejsca stojące", text = "trzymaj Go.", strong = true },
+    { lead = "Serwetko złożona we czworo", text = "czekaj na kolanie.", strong = true },
+    { lead = "Ostatni kęsie", text = "bądź jedyny.", strong = true },
+    { lead = "Sosie po nadgarstek", text = "nie spiesz się.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-11-24
+  updated = 2026-11-30
   title = 'Znaki i cuda tego tygodnia'
   lines = [
-    { text = "Jedno (1) imię, zawołane trzy razy z przedpokoju, odnotowane na podeście, bez odpowiedzi" },
-    { text = "Jedna (1) puszka, otwarta w kuchni, usłyszana z drugiego końca domu w cztery sekundy" },
-    { text = "Jedna (1) szuflada, zamknięta i nieotwierana, czeka na swój dzień" },
-    { text = "Jeden (1) promyk, zapowiedziany na czwartek, już leży na podłodze i ktoś przy nim stoi" },
-    { text = "Jedna (1) tęcza, nadal towarzyszy, nadal nie poinformowana" },
+    { text = "Jedna (1) serwetka, złożona we czworo, przez sześć przystanków na kolanie, nieużyta" },
+    { text = "Jeden (1) nadgarstek, w sosie, zostawiony sosowi" },
+    { text = "Jedna (1) szklanka, odsunięta o szerokość kciuka, nietknięta" },
+    { text = "Jeden (1) ręcznik, zdjęty o czwartej, pod nim podłoga jaśniejsza" },
+    { text = "Jeden (1) kogut, o nic niepytany, znów na nas spojrzał" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-11-29
+  updated = 2026-11-30
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Pn", text = "Złożona Serwetka" },
+    { lead = "Pn", text = "Złożona Serwetka", strong = true },
     { lead = "Cz", text = "Zimna Filiżanka" },
     { lead = "Sb", text = "Ugnieciony Koc" },
   ]
