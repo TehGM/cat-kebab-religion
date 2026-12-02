@@ -209,6 +209,8 @@ never is, it simply stays here.
 - day 940 (name-called-stairs): His name, called three times from the foot of the stairs, was passed on the landing without a stop; the household divides into the Party of the Ear (not heard) and the Party of the Name (heard, not owed an answer). The same name said in the kitchen with a tin in the other hand was answered in four seconds, which the Party of the Name holds was the tin. Br. Michał calls it still. No thread touched.
 - day 941 (drawer-checked-by-shutting): the drawer is checked once a year, by the clerk, by pushing it shut; it has never been opened to be checked, since a drawer opened is a drawer in use. The runner catches at the third inch and gives way, and the sound it makes on closing is entered in the log as *shut*; the Church takes the giving way as the drawer's answer. No thread touched.
 
+- day 949 (moons-that-are-pizza): № 2,818, Jupiter's pizza moons (already canon), divided over by the Party of the Orbit and the Party of the Delivery; the Church ruled they are moons while they orbit and pizzas while looked at. Br. Anselm counted the toppings on the nearer one and found the number neither high nor low. No thread touched.
+
 ## Newcomers
 
 Witnesses and voices who have appeared but are not yet in the CANON table. One line each:
