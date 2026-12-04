@@ -210,6 +210,7 @@ never is, it simply stays here.
 - day 941 (drawer-checked-by-shutting): the drawer is checked once a year, by the clerk, by pushing it shut; it has never been opened to be checked, since a drawer opened is a drawer in use. The runner catches at the third inch and gives way, and the sound it makes on closing is entered in the log as *shut*; the Church takes the giving way as the drawer's answer. No thread touched.
 
 - day 949 (moons-that-are-pizza): № 2,818, Jupiter's pizza moons (already canon), divided over by the Party of the Orbit and the Party of the Delivery; the Church ruled they are moons while they orbit and pizzas while looked at. Br. Anselm counted the toppings on the nearer one and found the number neither high nor low. No thread touched.
+- day 951 (counted-by-the-biscuits): the reading-room tin beside the clock is filled on the first of the month by whoever remembers; the clerk counted 212 biscuits gone by the twelfth and entered "believers, not known" beside it. Br. Tomasz refilled it on the thirteenth, and a man delivering a parcel took three and is counted. No thread touched.
 
 ## Newcomers
 
