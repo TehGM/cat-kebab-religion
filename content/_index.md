@@ -31,14 +31,14 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-05
+  updated = 2026-12-06
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The blanket, worked at both ends", text = "lie as He left you.", strong = true },
-    { lead = "The ridge, a paw wide", text = "be warm for whoever sits.", strong = true },
-    { lead = "The corner, carried", text = "go before us into the next room.", strong = true },
+    { lead = "The dab, planned", text = "be more than you thought.", strong = true },
+    { lead = "The sleeve, at the sixth stop", text = "be less than we wanted.", strong = true },
+    { lead = "The gap between", text = "keep us in it, with a napkin.", strong = true },
   ]
 
 [[panels]]
@@ -55,13 +55,13 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-05
+  updated = 2026-12-06
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Sat", text = "the Kneaded Blanket" },
     { lead = "Mon", text = "the Cropped Tail" },
     { lead = "Tue", text = "the Reading-Room Stool" },
+    { lead = "Fri", text = "the Other Side of the Door" },
   ]
-  note = 'ridges, kept'
+  note = 'no spoons, no numbers'
 +++

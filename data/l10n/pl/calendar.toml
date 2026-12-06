@@ -153,3 +153,7 @@
 [dated."2026-12-08"]
   name = "Wspomnienie Stołka z Czytelni"
   short = "Stołek z Czytelni"
+
+[dated."2026-12-11"]
+  name = "Czuwanie przy Drugiej Stronie Drzwi"
+  short = "Druga Strona Drzwi"

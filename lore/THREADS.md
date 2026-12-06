@@ -211,6 +211,7 @@ never is, it simply stays here.
 
 - day 949 (moons-that-are-pizza): № 2,818, Jupiter's pizza moons (already canon), divided over by the Party of the Orbit and the Party of the Delivery; the Church ruled they are moons while they orbit and pizzas while looked at. Br. Anselm counted the toppings on the nearer one and found the number neither high nor low. No thread touched.
 - day 951 (counted-by-the-biscuits): the reading-room tin beside the clock is filled on the first of the month by whoever remembers; the clerk counted 212 biscuits gone by the twelfth and entered "believers, not known" beside it. Br. Tomasz refilled it on the thirteenth, and a man delivering a parcel took three and is counted. No thread touched.
+- day 953 (more-than-you-think-read-slowly): Br. Anselm asked for the garlic-sauce figure so that he might avoid it; told there is none, he is understood to be avoiding it anyway. No thread touched.
 
 ## Newcomers
 
