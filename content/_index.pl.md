@@ -13,37 +13,37 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-06
+  updated = 2026-12-07
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Odrobino, zaplanowana", text = "bądź większa, niż myśleliśmy.", strong = true },
-    { lead = "Rękawie na szóstym przystanku", text = "bądź mniejszy, niż chcieliśmy.", strong = true },
-    { lead = "Szczelino pośrodku", text = "trzymaj nas w sobie, z serwetką.", strong = true },
+    { lead = "Ogonie za krawędzią", text = "idź dalej bez nas.", strong = true },
+    { lead = "Ramo, cięta z niewłaściwej strony", text = "bądź szersza niż to popołudnie.", strong = true },
+    { lead = "Lupo brata Weia", text = "nie znajdź niczego i bądź przy tym łaskawa.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-11-30
+  updated = 2026-12-07
   title = 'Znaki i cuda tego tygodnia'
   lines = [
-    { text = "Jedna (1) serwetka, złożona we czworo, przez sześć przystanków na kolanie, nieużyta" },
-    { text = "Jeden (1) nadgarstek, w sosie, zostawiony sosowi" },
-    { text = "Jedna (1) szklanka, odsunięta o szerokość kciuka, nietknięta" },
-    { text = "Jeden (1) ręcznik, zdjęty o czwartej, pod nim podłoga jaśniejsza" },
-    { text = "Jeden (1) kogut, o nic niepytany, znów na nas spojrzał" },
+    { text = "Jeden (1) ogon, poza kadrem, policzony w całości" },
+    { text = "Jedna (1) lupa, odłożona do szuflady, bez ustaleń" },
+    { text = "Jedna (1) filiżanka, postawiona po prawej, pięćdziesiąt jeden minut, niewypita" },
+    { text = "Jeden (1) koc, pofałdowany, niewygładzony, z jednego końca zajęty" },
+    { text = "Jeden (1) stołek, odwrócony tyłem, nieobrócony, nie na długo zajęty" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-06
+  updated = 2026-12-07
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
     { lead = "Pn", text = "Ucięty Ogon" },
     { lead = "Wt", text = "Stołek z Czytelni" },
-    { lead = "Pt", text = "Druga Strona Drzwi" },
+    { lead = "Pt", text = "Druga Strona Drzwi", strong = true },
   ]
   note = 'bez łyżek, bez liczb'
 +++

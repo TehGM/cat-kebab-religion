@@ -31,37 +31,37 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-06
+  updated = 2026-12-07
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The dab, planned", text = "be more than you thought.", strong = true },
-    { lead = "The sleeve, at the sixth stop", text = "be less than we wanted.", strong = true },
-    { lead = "The gap between", text = "keep us in it, with a napkin.", strong = true },
+    { lead = "The tail, past the border", text = "go on without us.", strong = true },
+    { lead = "The frame, cut on the wrong side", text = "be wider than the afternoon.", strong = true },
+    { lead = "The magnifying glass", text = "find nothing, and be kind about it.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-11-30
+  updated = 2026-12-07
   title = 'Signs & Wonders This Week'
   lines = [
-    { text = "One (1) napkin, folded in four, kept on a knee for six stops, unused" },
-    { text = "One (1) wrist, sauced, and left to the sauce" },
-    { text = "One (1) glass, moved inward by a thumb's width, undisturbed" },
-    { text = "One (1) towel, taken up at four, floor paler beneath" },
-    { text = "One (1) rooster, not asked, looked at us again" },
+    { text = "One (1) tail, out of frame, counted at full length" },
+    { text = "One (1) magnifying glass, returned to its drawer, no finding" },
+    { text = "One (1) cup, left on the right, fifty-one minutes, undrunk" },
+    { text = "One (1) blanket, ridged, not smoothed, sat on at one end" },
+    { text = "One (1) stool, facing away, not turned, not sat on for long" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-06
+  updated = 2026-12-07
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
     { lead = "Mon", text = "the Cropped Tail" },
     { lead = "Tue", text = "the Reading-Room Stool" },
-    { lead = "Fri", text = "the Other Side of the Door" },
+    { lead = "Fri", text = "the Other Side of the Door", strong = true },
   ]
   note = 'no spoons, no numbers'
 +++
