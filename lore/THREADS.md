@@ -213,6 +213,7 @@ never is, it simply stays here.
 - day 951 (counted-by-the-biscuits): the reading-room tin beside the clock is filled on the first of the month by whoever remembers; the clerk counted 212 biscuits gone by the twelfth and entered "believers, not known" beside it. Br. Tomasz refilled it on the thirteenth, and a man delivering a parcel took three and is counted. No thread touched.
 - day 954 (the-tail-went-on): the frame round № 2,450 was cut by a framer asked to leave room on the right, who left it on the left; nothing on the left has been missed, so the Church cannot say he was wrong. A tail out of frame is entered at full length; the photograph is "the part that stayed". Br. Wei searched the picture with a magnifying glass. No thread touched.
 - day 953 (more-than-you-think-read-slowly): Br. Anselm asked for the garlic-sauce figure so that he might avoid it; told there is none, he is understood to be avoiding it anyway. No thread touched.
+- day 955 (the-stool-stays): the reading-room stool was set down once by somebody carrying something else, on the way to the kettle, and has stayed as set; the longest sitting on record is seven minutes (Br. Anselm, from the door), the sitter looking at the radiator throughout. Br. Dmitri asked for a half turn and neither withdrew nor pressed the question; ruled that the stool stays, and that a ruling would only make it a position. Pairs with day 905 (facing-forward). No thread touched.
 
 ## Newcomers
 

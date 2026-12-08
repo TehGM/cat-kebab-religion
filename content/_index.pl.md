@@ -13,14 +13,14 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-07
+  updated = 2026-12-08
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Ogonie za krawędzią", text = "idź dalej bez nas.", strong = true },
-    { lead = "Ramo, cięta z niewłaściwej strony", text = "bądź szersza niż to popołudnie.", strong = true },
-    { lead = "Lupo brata Weia", text = "nie znajdź niczego i bądź przy tym łaskawa.", strong = true },
+    { lead = "Stołku, postawiony w drodze do czajnika", text = "stój, jak cię postawiono.", strong = true },
+    { lead = "Kaloryferze", text = "bądź oglądany łaskawie i nie proszony o obrót.", strong = true },
+    { lead = "Siódma minuto", text = "wstań z własnej woli.", strong = true },
   ]
 
 [[panels]]
@@ -37,13 +37,13 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-07
+  updated = 2026-12-08
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Pn", text = "Ucięty Ogon" },
     { lead = "Wt", text = "Stołek z Czytelni" },
     { lead = "Pt", text = "Druga Strona Drzwi", strong = true },
+    { lead = "Nd", text = "Druga Porcja" },
   ]
   note = 'bez łyżek, bez liczb'
 +++
