@@ -161,3 +161,7 @@
 [dated."2026-12-13"]
   name = "Święto Drugiej Porcji"
   short = "Druga Porcja"
+
+[dated."2026-12-15"]
+  name = "Wspomnienie Zapasowej Tortilli"
+  short = "Zapasowa Tortilla"
