@@ -214,6 +214,7 @@ never is, it simply stays here.
 - day 954 (the-tail-went-on): the frame round № 2,450 was cut by a framer asked to leave room on the right, who left it on the left; nothing on the left has been missed, so the Church cannot say he was wrong. A tail out of frame is entered at full length; the photograph is "the part that stayed". Br. Wei searched the picture with a magnifying glass. No thread touched.
 - day 953 (more-than-you-think-read-slowly): Br. Anselm asked for the garlic-sauce figure so that he might avoid it; told there is none, he is understood to be avoiding it anyway. No thread touched.
 - day 955 (the-stool-stays): the reading-room stool was set down once by somebody carrying something else, on the way to the kettle, and has stayed as set; the longest sitting on record is seven minutes (Br. Anselm, from the door), the sitter looking at the radiator throughout. Br. Dmitri asked for a half turn and neither withdrew nor pressed the question; ruled that the stool stays, and that a ruling would only make it a position. Pairs with day 905 (facing-forward). No thread touched.
+- day 958 (the-door-is-opened-and-left): He asks for a door from the near side, in the voice described as a hinge, and sits in the doorway looking at the other room; Br. Anselm timed the sitting at four minutes and the going-through at none. A door is not shut while He looks at it. Sr. Ingrid held one for eleven minutes on a Thursday. The vigil is kept by opening a door the width of a cat, twice, and sitting down. The seed "the door, both ways" is planted here in a clause: turning back is thoroughness, not indecision, and has been ruled so more than once. No thread touched.
 
 ## Newcomers
 
@@ -250,9 +251,6 @@ dispute or lay out the doctrine a seed describes.
   leaving is held not to arise.
 - **The catalogue of laser colours**, kept in a drawer, not consulted. Green was thought to
   mean patience until it fell on someone impatient, twice in one week.
-- **The door, both ways.** Doctrine has long allowed that He wants to be on the other side
-  of every door, including the one He has just come through. The Church does not call this
-  indecision; it calls it thoroughness.
 
 ---
 

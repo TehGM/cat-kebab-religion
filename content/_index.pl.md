@@ -13,14 +13,14 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-10
+  updated = 2026-12-11
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Sałatko bez dodatków", text = "bądź zjedzona przodem do przodu.", strong = true },
-    { lead = "Ogórku na widelcu", text = "bądź potrzebniejszy.", strong = true },
-    { lead = "Śmieciarko pod murkiem", text = "cofaj i nie bądź zauważona.", strong = true },
+    { lead = "Drzwi otwarte na szerokość kota", text = "bądźcie przejrzane na wylot.", strong = true },
+    { lead = "Ręko na klamce", text = "bądź cierpliwa i nie proś o nic.", strong = true },
+    { lead = "Drugi pokoju, bez zmian", text = "wystarcz.", strong = true },
   ]
 
 [[panels]]
@@ -37,13 +37,14 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-10
+  updated = 2026-12-11
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Pt", text = "Druga Strona Drzwi" },
+    { lead = "Pt", text = "Druga Strona Drzwi", strong = true },
     { lead = "Nd", text = "Druga Porcja" },
     { lead = "Wt", text = "Zapasowa Tortilla" },
+    { lead = "Cz", text = "Ciepłe Krzesło" },
   ]
   note = 'bez łyżek, bez liczb'
 +++
