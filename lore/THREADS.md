@@ -90,7 +90,8 @@ hours, never played (№ 3,870). What key it is in is not recorded.
 Two astronaut kittens fought over whether garlic sauce counts as weather (№ 1,401, day 359).
 The Church holds that both were right. The outcome is not recorded.
 - Status: open. Settled in the Church's usual way, which is to say not at all.
-- Last touched: never.
+- Last touched: day 959 (neither-blade-landed)
+- Log: day 959 (neither-blade-landed): the photograph is the only sighting that is a fight; no second photograph exists; Br. Wei waited a year for the blow and now minds the blades, which are clean.
 
 ### The turtle's letters
 "The turtle writes to us at christmas" (note on № 4, the Stack). What the turtle writes has

@@ -31,14 +31,14 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-11
+  updated = 2026-12-12
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The door, opened the width of a cat", text = "be looked through.", strong = true },
-    { lead = "The hand on the handle", text = "be patient, and not the one asking.", strong = true },
-    { lead = "The other room, unchanged", text = "be enough.", strong = true },
+    { lead = "The blade, held at the crossing", text = "be kept clean.", strong = true },
+    { lead = "The blow, not yet struck", text = "be left where it is.", strong = true },
+    { lead = "The second photograph, never taken", text = "be no loss to us.", strong = true },
   ]
 
 [[panels]]
@@ -55,11 +55,10 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-11
+  updated = 2026-12-12
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Fri", text = "the Other Side of the Door", strong = true },
     { lead = "Sun", text = "the Second Helping" },
     { lead = "Tue", text = "the Spare Tortilla" },
     { lead = "Thu", text = "the Warm Chair" },
