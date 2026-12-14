@@ -218,6 +218,7 @@ never is, it simply stays here.
 - day 958 (the-door-is-opened-and-left): He asks for a door from the near side, in the voice described as a hinge, and sits in the doorway looking at the other room; Br. Anselm timed the sitting at four minutes and the going-through at none. A door is not shut while He looks at it. Sr. Ingrid held one for eleven minutes on a Thursday. The vigil is kept by opening a door the width of a cat, twice, and sitting down. The seed "the door, both ways" is planted here in a clause: turning back is thoroughness, not indecision, and has been ruled so more than once. No thread touched.
 
 - day 960 (the-pot-was-not-counted): Br. Tomasz, who had the ladle, called the depot stew finished and took a second ladle of it, a third of a ladle past the first (Br. Anselm); nine at the table said nothing, and Br. Anselm laid his pencil down unused, the only time he has kept a number. The second slice in № 1,266 is held to be the same kind of thing. No thread touched.
+- day 961 (the-pane-is-canonised): a pane of glass, where He chattered at a bird for six minutes, canonised with its sill; a nose-print on the inside, a little below the middle, is not to be cleaned. Sr. Ingrid has decided № 3,999 is a bird, and is fine about it; the Church adds that the look in it is not the chattering look. No thread touched.
 
 ## Newcomers
 

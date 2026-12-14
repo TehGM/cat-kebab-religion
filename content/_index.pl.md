@@ -13,37 +13,37 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-13
+  updated = 2026-12-14
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Chochlo, wzięta po raz drugi", text = "bądź wzięta spokojnym krokiem.", strong = true },
-    { lead = "Garnku, ogłoszony pustym", text = "miej jeszcze trochę.", strong = true },
-    { lead = "Ołówku, odłożony przy widelcu", text = "zostań tam, gdzie leżysz.", strong = true },
+    { lead = "Szybo, trochę zabrudzona", text = "bądź dość przejrzysta.", strong = true },
+    { lead = "Ptaku, któremu nic nie powiedziano", text = "zostań na parapecie.", strong = true },
+    { lead = "Odcisku nosa, poniżej środka", text = "zostań, gdzie jesteś.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-12-07
+  updated = 2026-12-14
   title = 'Znaki i cuda tego tygodnia'
   lines = [
-    { text = "Jeden (1) ogon, poza kadrem, policzony w całości" },
-    { text = "Jedna (1) lupa, odłożona do szuflady, bez ustaleń" },
-    { text = "Jedna (1) filiżanka, postawiona po prawej, pięćdziesiąt jeden minut, niewypita" },
-    { text = "Jeden (1) koc, pofałdowany, niewygładzony, z jednego końca zajęty" },
-    { text = "Jeden (1) stołek, odwrócony tyłem, nieobrócony, nie na długo zajęty" },
+    { text = "Jedna (1) chochla, wzięta dwa razy, dziewięcioro świadków, bez uwag" },
+    { text = "Jeden (1) ołówek, położony przy widelcu, liczba zachowana" },
+    { text = "Jedno (1) ostrze, różowe, skrzyżowane, nadal skrzyżowane" },
+    { text = "Jedne (1) drzwi, otwarte na szerokość kota, nikt nie przeszedł" },
+    { text = "Jedna (1) sałatka, zjedzona przodem do kierunku jazdy, śmieciarka za plecami" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-13
+  updated = 2026-12-14
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Nd", text = "Druga Porcja" },
     { lead = "Wt", text = "Zapasowa Tortilla" },
     { lead = "Cz", text = "Ciepłe Krzesło" },
+    { lead = "Sb", text = "Niewyfotografowane Objawienie" },
   ]
   note = 'bez łyżek, bez liczb'
 +++

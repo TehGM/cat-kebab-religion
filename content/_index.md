@@ -31,37 +31,37 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-13
+  updated = 2026-12-14
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The ladle, taken a second time", text = "be taken at a walking pace.", strong = true },
-    { lead = "The pot, called empty", text = "be found to have more.", strong = true },
-    { lead = "The pencil, laid by the fork", text = "stay where it was put.", strong = true },
+    { lead = "The pane, left a little smeared", text = "be clear enough.", strong = true },
+    { lead = "The bird, not told", text = "stay on the sill.", strong = true },
+    { lead = "The nose-print, below the middle", text = "be left where it is.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-12-07
+  updated = 2026-12-14
   title = 'Signs & Wonders This Week'
   lines = [
-    { text = "One (1) tail, out of frame, counted at full length" },
-    { text = "One (1) magnifying glass, returned to its drawer, no finding" },
-    { text = "One (1) cup, left on the right, fifty-one minutes, undrunk" },
-    { text = "One (1) blanket, ridged, not smoothed, sat on at one end" },
-    { text = "One (1) stool, facing away, not turned, not sat on for long" },
+    { text = "One (1) ladle, taken twice, nine witnesses, no remarks" },
+    { text = "One (1) pencil, laid down by a fork, figure kept" },
+    { text = "One (1) blade, pink, crossed, still crossed" },
+    { text = "One (1) door, open the width of a cat, nobody through" },
+    { text = "One (1) salad, eaten facing forward, bin lorry at its back" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-13
+  updated = 2026-12-14
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Sun", text = "the Second Helping" },
     { lead = "Tue", text = "the Spare Tortilla" },
     { lead = "Thu", text = "the Warm Chair" },
+    { lead = "Sat", text = "the Unphotographed Sighting" },
   ]
   note = 'no spoons, no numbers'
 +++
