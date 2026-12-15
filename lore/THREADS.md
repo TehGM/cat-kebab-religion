@@ -219,6 +219,7 @@ never is, it simply stays here.
 
 - day 960 (the-pot-was-not-counted): Br. Tomasz, who had the ladle, called the depot stew finished and took a second ladle of it, a third of a ladle past the first (Br. Anselm); nine at the table said nothing, and Br. Anselm laid his pencil down unused, the only time he has kept a number. The second slice in № 1,266 is held to be the same kind of thing. No thread touched.
 - day 961 (the-pane-is-canonised): a pane of glass, where He chattered at a bird for six minutes, canonised with its sill; a nose-print on the inside, a little below the middle, is not to be cleaned. Sr. Ingrid has decided № 3,999 is a bird, and is fine about it; the Church adds that the look in it is not the chattering look. No thread touched.
+- day 962 (the-spare-tortilla): one tortilla is kept folded in the drawer against a wrap lost in flight and has not been needed; the Party of the Fold (a spare waits, and waiting is freshness) and the Party of the Pan (it stiffens at the crease) divide over it. Sr. Ingrid, for the Fold; Br. Wei, for the Pan, unfolded it to the hinge in the spring, it made a sound, and he folded it back. The drawer is opened once a year, on this day, for a look, and shut at the third inch (day 941). Nobody touches it. Pairs with № 2,210. No thread touched.
 
 ## Newcomers
 
