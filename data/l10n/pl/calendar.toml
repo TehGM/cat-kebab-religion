@@ -173,3 +173,7 @@
 [dated."2026-12-19"]
   name = "Wspomnienie Objawienia Niewyfotografowanego"
   short = "Niewyfotografowane Objawienie"
+
+[dated."2026-12-21"]
+  name = "Wspomnienie Promienia Najkrótszego"
+  short = "Krótki Promień"
