@@ -177,3 +177,7 @@
 [dated."2026-12-21"]
   name = "Wspomnienie Promienia Najkrótszego"
   short = "Krótki Promień"
+
+[dated."2026-12-23"]
+  name = "Czuwanie przy Saszetce Nieotwartej"
+  short = "Nieotwarta Saszetka"

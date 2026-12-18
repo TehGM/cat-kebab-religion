@@ -84,7 +84,9 @@ Part of the residency, but its own question: both paws raised above the synthesi
 hours, never played (№ 3,870). What key it is in is not recorded.
 - Status: **keep open.** If the chord is ever played it should be the biggest day the faith
   has had, which is a good reason for it not to happen.
-- Last touched: never.
+- Last touched: day 965 (hands-above-the-page)
+- Log:
+  - day 965 (hands-above-the-page): the reading room begins every reading with both hands raised above the page and a count of four, said to be copied from № 3,870 (or № 3,870 from it). The chord itself stays unplayed.
 
 ### The Schism
 Two astronaut kittens fought over whether garlic sauce counts as weather (№ 1,401, day 359).
