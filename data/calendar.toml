@@ -278,3 +278,9 @@
   name = "Vigil of the Unopened Sachet"
   short = "the Unopened Sachet"
   why = "the one sauce sachet at the bottom of the bag, found on the last day and kept shut; the faithful hold it up to the light, say that it is there, and put it back"
+
+[[dated]]
+  date = 2026-12-26
+  name = "Day of the Biscuit Tin Opened in Hope"
+  short = "the Biscuit Tin"
+  why = "the tin beside the reading-room clock, opened in hope and found to hold buttons; the faithful look at the buttons for the length of one kettle and close the lid"

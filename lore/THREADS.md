@@ -119,7 +119,9 @@ it daily since.
 A kitten, paws together, gazing up at a doughnut it has not reached (№ 907). "We are hopeful
 on the kitten's behalf."
 - Status: open. A small, kind thread; it should end well if it ever ends.
-- Last touched: never.
+- Last touched: day 967 (the-doughnut-where-it-was)
+- Log:
+  - day 967 (the-doughnut-where-it-was): № 907 reported as a sighting; the kitten has held its paws together since day 310 and the doughnut has not come down. The record's "hopeful on the kitten's behalf" is read and left unamended; the doughnut "is not to be lowered". Touched, not advanced.
 
 ### The lost teachings
 Everything taught before the book was opened. More fragments may turn up — in a coat pocket,

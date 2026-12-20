@@ -13,14 +13,14 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-19
+  updated = 2026-12-20
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Obchodzie o trzeciej", text = "odbądź się bez zapisu.", strong = true },
-    { lead = "Numerze bez obrazu", text = "bądź odczytany raz i odłożony.", strong = true },
-    { lead = "Drzwi, przy których stanął", text = "nie pytajcie dlaczego.", strong = true },
+    { lead = "Kociaku ze złożonymi łapkami", text = "bądź w naszej nadziei.", strong = true },
+    { lead = "Pączku w różowej mgławicy", text = "nie schodź niżej.", strong = true },
+    { lead = "Wpisie bez poprawek", text = "stój, jak wpisano.", strong = true },
   ]
 
 [[panels]]
@@ -37,13 +37,13 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-19
+  updated = 2026-12-20
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Sb", text = "Niewyfotografowane Objawienie", strong = true },
     { lead = "Pn", text = "Krótki Promień" },
     { lead = "Śr", text = "Nieotwarta Saszetka" },
+    { lead = "Sb", text = "Puszka po Herbatnikach" },
   ]
   note = 'czytaj numery, nie obrazy'
 +++
