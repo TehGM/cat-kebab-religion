@@ -13,35 +13,35 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-20
+  updated = 2026-12-21
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Kociaku ze złożonymi łapkami", text = "bądź w naszej nadziei.", strong = true },
-    { lead = "Pączku w różowej mgławicy", text = "nie schodź niżej.", strong = true },
-    { lead = "Wpisie bez poprawek", text = "stój, jak wpisano.", strong = true },
+    { lead = "Promieniu na linoleum", text = "bądź tak długi, jak jesteś.", strong = true },
+    { lead = "Stole pod ścianą", text = "wróć na miejsce.", strong = true },
+    { lead = "Szerokości łapy", text = "wystarcz.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-12-14
+  updated = 2026-12-21
   title = 'Znaki i cuda tego tygodnia'
   lines = [
-    { text = "Jedna (1) chochla, wzięta dwa razy, dziewięcioro świadków, bez uwag" },
-    { text = "Jeden (1) ołówek, położony przy widelcu, liczba zachowana" },
-    { text = "Jedno (1) ostrze, różowe, skrzyżowane, nadal skrzyżowane" },
-    { text = "Jedne (1) drzwi, otwarte na szerokość kota, nikt nie przeszedł" },
-    { text = "Jedna (1) sałatka, zjedzona przodem do kierunku jazdy, śmieciarka za plecami" },
+    { text = "Jeden (1) stół, odsunięty pod ścianę, wieczorem postawiony z powrotem" },
+    { text = "Jeden (1) promień, siedem kroków podłogi, przebyte w całości" },
+    { text = "Jedno (1) krzesło, opuszczone dla czajnika, nieodzyskane" },
+    { text = "Jedna (1) tortilla, złożona, szuflada zamknięta na trzecim calu" },
+    { text = "Jeden (1) zegar, spóźniony o cztery minuty, nikt się nie spóźnił" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-20
+  updated = 2026-12-21
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Pn", text = "Krótki Promień" },
+    { lead = "Pn", text = "Krótki Promień", strong = true },
     { lead = "Śr", text = "Nieotwarta Saszetka" },
     { lead = "Sb", text = "Puszka po Herbatnikach" },
   ]

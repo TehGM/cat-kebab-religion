@@ -31,35 +31,35 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-20
+  updated = 2026-12-21
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The kitten with its paws together", text = "be hoped for, in turn.", strong = true },
-    { lead = "The doughnut in the pink", text = "not be lowered.", strong = true },
-    { lead = "The record, unamended", text = "stand as written.", strong = true },
+    { lead = "The beam across the lino", text = "be as long as it is.", strong = true },
+    { lead = "The table at the wall", text = "be put back.", strong = true },
+    { lead = "The paw's width", text = "be enough.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-12-14
+  updated = 2026-12-21
   title = 'Signs & Wonders This Week'
   lines = [
-    { text = "One (1) ladle, taken twice, nine witnesses, no remarks" },
-    { text = "One (1) pencil, laid down by a fork, figure kept" },
-    { text = "One (1) blade, pink, crossed, still crossed" },
-    { text = "One (1) door, open the width of a cat, nobody through" },
-    { text = "One (1) salad, eaten facing forward, bin lorry at its back" },
+    { text = "One (1) table, moved to the wall, returned by evening" },
+    { text = "One (1) beam, seven paces of floor, crossed in full" },
+    { text = "One (1) chair, vacated for the kettle, not recovered" },
+    { text = "One (1) tortilla, folded, drawer shut at the third inch" },
+    { text = "One (1) clock, four minutes slow, nobody late" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-20
+  updated = 2026-12-21
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Mon", text = "the Short Sunbeam" },
+    { lead = "Mon", text = "the Short Sunbeam", strong = true },
     { lead = "Wed", text = "the Unopened Sachet" },
     { lead = "Sat", text = "the Biscuit Tin" },
   ]
