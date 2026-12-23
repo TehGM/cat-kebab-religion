@@ -31,14 +31,14 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-22
+  updated = 2026-12-23
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The paper at the bottom", text = "be dark and hold.", strong = true },
-    { lead = "The second fold", text = "be the last.", strong = true },
-    { lead = "The sleeve in the bin", text = "be looked at first.", strong = true },
+    { lead = "The cupboard at five", text = "be looked at.", strong = true },
+    { lead = "The tin at six", text = "be opened once.", strong = true },
+    { lead = "The hour between", text = "be not wasted.", strong = true },
   ]
 
 [[panels]]
@@ -55,13 +55,14 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-22
+  updated = 2026-12-23
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Wed", text = "the Unopened Sachet" },
+    { lead = "Wed", text = "the Unopened Sachet", strong = true },
     { lead = "Sat", text = "the Biscuit Tin" },
     { lead = "Sun", text = "the Glass Moved Inward" },
+    { lead = "Tue", text = "the Next Number" },
   ]
   note = 'read the numbers, not the pictures'
 +++
