@@ -99,7 +99,9 @@ The Church holds that both were right. The outcome is not recorded.
 "The turtle writes to us at christmas" (note on № 4, the Stack). What the turtle writes has
 never been published.
 - Status: open. A seasonal hook: late December is the natural moment, once.
-- Last touched: never.
+- Last touched: day 971 (the-turtle-has-posted)
+- Log:
+  - day 971 (the-turtle-has-posted): the letter is said to be posted and on the road at the turtle's pace; Br. Anselm has pencilled a mark on the post tray where it will be laid; the contents stay unknown, and past letters are in the drawer, unread aloud. Touched, not advanced.
 
 ### The cow and the saucer
 A small cow in a space helmet and a flying saucer, behind the six-beam gaze (№ 1,875).
