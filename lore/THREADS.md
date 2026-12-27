@@ -113,9 +113,10 @@ None of it is explained. The saucer is "presumed unrelated".
 № 3,204: He leans, paws draped, on an edge that does not exist. Br. Thiago has thought about
 it daily since.
 - Status: **keep open.**
-- Last touched: day 890 (asked-nothing)
+- Last touched: day 974 (glass-moved-inward)
 - Log:
   - day 890 (asked-nothing): Br. Thiago reads the invisible support as the road of the second Receipt Fragment, which asked nothing and so declined to appear. The Church "has not said he is wrong".
+  - day 974 (glass-moved-inward): Br. Thiago notes that a table edge can be moved a thumb's width, which the other edge cannot, and has stopped looking for it. Touched, not advanced.
 
 ### The novice
 A kitten, paws together, gazing up at a doughnut it has not reached (№ 907). "We are hopeful
@@ -234,6 +235,7 @@ never is, it simply stays here.
 - day 970 (supper-at-five): He stood before the tin cupboard at five, in a house where supper is at six, for fifty-two minutes (Br. Anselm, timed), silent for the first forty and never in a hurry; the Party of the Hour (it was early, and may be refused at the cupboard) and the Party of the Asking (the clock is late) divide, and the Church holds that supper was served at six and asked for at five and retains the dispute. Sr. Aniela's answer: He was in the kitchen at both. No thread touched.
 - day 972 (good-morning-to-the-rooster): Br. Callum has greeted the photograph of № 4,102 every morning since the autumn, standing, before the kettle, and asks whether the evening wants a goodnight; ruled that a colleague in transit is greeted once at the start and not seen off, and that a second greeting in a day turns it into a question. The charts were no help, as ever. No thread touched.
 - day 973 (the-tin-holds-buttons): the reading-room tin beside the clock, empty of biscuits well before the month's end, was found holding thirty-one buttons, none alike (two horn, one brass with an anchor, one small white, probably a shirt's), put there by nobody seen. Not taken, not traced: on loan to the reading room from somebody. The clerk entered "buttons, not known" under "believers, not known" (day 951). Looked at for one kettle, lid closed slowly. No thread touched.
+- day 974 (glass-moved-inward): four households move the glass a thumb's width (Br. Anselm: twenty-two millimetres) from the table's edge before He passes; ruled a courtesy to the table, not an argument with the cat, and not a catching (cf. day 937). He is not seen to look at it. Edge thread touched in passing (Br. Thiago).
 
 ## Newcomers
 

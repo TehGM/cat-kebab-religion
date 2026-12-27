@@ -197,3 +197,7 @@
 [dated."2026-12-31"]
   name = "Dzień Wolnego Mrugnięcia Odwzajemnionego"
   short = "Wolne Mrugnięcie"
+
+[dated."2027-01-02"]
+  name = "Święto Nowego Kalendarza, Powieszonego Krzywo"
+  short = "Krzywy Kalendarz"
