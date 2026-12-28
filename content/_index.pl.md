@@ -13,35 +13,34 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-27
+  updated = 2026-12-28
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Szklanko przy krawędzi", text = "bądź przesunięta o kciuk do środka.", strong = true },
-    { lead = "Przejściu", text = "bądź wzdłuż stołu, w Jego odległości.", strong = true },
-    { lead = "Dwadzieścia dwa milimetry", text = "zostańcie tam, gdzie leżą.", strong = true },
+    { lead = "Drugi gramofonie", text = "graj z prędkością, do jakiej cię zrobiono.", strong = true },
+    { lead = "Igło", text = "zostań opuszczona i nie pytana o nic.", strong = true },
+    { lead = "Dziewiętnaście łapek i sześć tuńczyków", text = "zostańcie tam, gdzie przyklejone.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-12-21
+  updated = 2026-12-28
   title = 'Znaki i cuda tego tygodnia'
   lines = [
-    { text = "Jeden (1) stół, odsunięty pod ścianę, wieczorem postawiony z powrotem" },
-    { text = "Jeden (1) promień, siedem kroków podłogi, przebyte w całości" },
-    { text = "Jedno (1) krzesło, opuszczone dla czajnika, nieodzyskane" },
-    { text = "Jedna (1) tortilla, złożona, szuflada zamknięta na trzecim calu" },
-    { text = "Jeden (1) zegar, spóźniony o cztery minuty, nikt się nie spóźnił" },
+    { text = "Jeden (1) gramofon, drugi, płyta z tektury, igła opuszczona" },
+    { text = "Jedna (1) szklanka, przesunięta o dwadzieścia dwa milimetry, bez słowa" },
+    { text = "Jedna (1) puszka, guziki, trzydzieści jeden, żaden taki sam" },
+    { text = "Jeden (1) rękaw, zdarty do drugiego zgięcia, nie do trzeciego" },
+    { text = "Jedna (1) dłoń, uniesiona nad stroną, trzymana do czterech" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-27
+  updated = 2026-12-28
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
-    { lead = "Nd", text = "Szklanka do Środka", strong = true },
     { lead = "Wt", text = "Następny Numer" },
     { lead = "Cz", text = "Wolne Mrugnięcie" },
     { lead = "Sb", text = "Krzywy Kalendarz" },

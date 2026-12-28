@@ -31,35 +31,34 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-27
+  updated = 2026-12-28
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The glass at the edge", text = "be moved a thumb inward.", strong = true },
-    { lead = "The passing", text = "be along the table, at His distance.", strong = true },
-    { lead = "The twenty-two millimetres", text = "be left where they lie.", strong = true },
+    { lead = "The second deck", text = "be played at the speed it was made for.", strong = true },
+    { lead = "The needle", text = "be left down, and not asked about.", strong = true },
+    { lead = "The nineteen paws and six tuna", text = "be left where they are stuck.", strong = true },
   ]
 
 [[panels]]
   id = "signs"
-  updated = 2026-12-21
+  updated = 2026-12-28
   title = 'Signs & Wonders This Week'
   lines = [
-    { text = "One (1) table, moved to the wall, returned by evening" },
-    { text = "One (1) beam, seven paces of floor, crossed in full" },
-    { text = "One (1) chair, vacated for the kettle, not recovered" },
-    { text = "One (1) tortilla, folded, drawer shut at the third inch" },
-    { text = "One (1) clock, four minutes slow, nobody late" },
+    { text = "One (1) deck, second, cardboard record, needle down" },
+    { text = "One (1) glass, moved twenty-two millimetres, unremarked" },
+    { text = "One (1) tin, buttons, thirty-one, none alike" },
+    { text = "One (1) sleeve, peeled to the second fold, not the third" },
+    { text = "One (1) hand, raised above a page, held for a count of four" },
   ]
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-27
+  updated = 2026-12-28
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Sun", text = "the Glass Moved Inward", strong = true },
     { lead = "Tue", text = "the Next Number" },
     { lead = "Thu", text = "the Slow Blink" },
     { lead = "Sat", text = "the Crooked Calendar" },

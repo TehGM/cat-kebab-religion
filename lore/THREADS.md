@@ -75,8 +75,9 @@ Three sets in four days (841, 843, 844), each on a different instrument; the cho
 is still imminent. Br. Michał has attended every one and slept through none. Another set
 could be reported at any time — but not often.
 - Status: open, and the least mysterious thing here. Good for a sighting now and then.
-- Last touched: day 894 (platter-was-a-pizza)
+- Last touched: day 975 (needle-down-on-cardboard)
 - Log:
+  - day 975 (needle-down-on-cardboard): № 3,862 shows a second deck, a different one from the pizza set, its record a round cardboard scratching pad with the needle down and the deck stickered (nineteen paws, six tuna, Br. Anselm); Br. Michał heard none of it start and has not slept, by choice. The sets are entered side by side, the four hours left blank. Touched, not advanced.
   - day 894 (platter-was-a-pizza): № 3,860 filed again: the pizza platter turned four hours and did not cool; Br. Michał heard it "from the belt" and calls it "correct" (disputed). Touched, not advanced.
 
 ### The chord
@@ -236,6 +237,7 @@ never is, it simply stays here.
 - day 972 (good-morning-to-the-rooster): Br. Callum has greeted the photograph of № 4,102 every morning since the autumn, standing, before the kettle, and asks whether the evening wants a goodnight; ruled that a colleague in transit is greeted once at the start and not seen off, and that a second greeting in a day turns it into a question. The charts were no help, as ever. No thread touched.
 - day 973 (the-tin-holds-buttons): the reading-room tin beside the clock, empty of biscuits well before the month's end, was found holding thirty-one buttons, none alike (two horn, one brass with an anchor, one small white, probably a shirt's), put there by nobody seen. Not taken, not traced: on loan to the reading room from somebody. The clerk entered "buttons, not known" under "believers, not known" (day 951). Looked at for one kettle, lid closed slowly. No thread touched.
 - day 974 (glass-moved-inward): four households move the glass a thumb's width (Br. Anselm: twenty-two millimetres) from the table's edge before He passes; ruled a courtesy to the table, not an argument with the cat, and not a catching (cf. day 937). He is not seen to look at it. Edge thread touched in passing (Br. Thiago).
+- day 975 (needle-down-on-cardboard): № 3,862, the second deck, record a cardboard scratching pad, needle already down; nineteen paw stickers and six tuna that nobody among the faithful applied (Br. Anselm). The Church had been calling the pizza deck "the deck" and has revised its notes. Only the residency thread touched.
 
 ## Newcomers
 
