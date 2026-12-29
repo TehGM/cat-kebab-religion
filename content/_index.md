@@ -31,14 +31,14 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-28
+  updated = 2026-12-29
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The second deck", text = "be played at the speed it was made for.", strong = true },
-    { lead = "The needle", text = "be left down, and not asked about.", strong = true },
-    { lead = "The nineteen paws and six tuna", text = "be left where they are stuck.", strong = true },
+    { lead = "The page left blank at the end", text = "be left blank, and slept on.", strong = true },
+    { lead = "The pencil, sharpened twice", text = "be asked nothing about it.", strong = true },
+    { lead = "The two-thirds", text = "be enough for the third.", strong = true },
   ]
 
 [[panels]]
@@ -55,7 +55,7 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-28
+  updated = 2026-12-29
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [

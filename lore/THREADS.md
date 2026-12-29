@@ -78,6 +78,7 @@ could be reported at any time — but not often.
 - Last touched: day 975 (needle-down-on-cardboard)
 - Log:
   - day 975 (needle-down-on-cardboard): № 3,862 shows a second deck, a different one from the pizza set, its record a round cardboard scratching pad with the needle down and the deck stickered (nineteen paws, six tuna, Br. Anselm); Br. Michał heard none of it start and has not slept, by choice. The sets are entered side by side, the four hours left blank. Touched, not advanced.
+- day 976 (two-thirds-of-the-day): Br. Anselm kept a log of the hours He was awake, filled the first page by Wednesday (mostly *asleep*; one entry, ten past six, at the door), and stopped on Thursday; he now logs when the kettle goes on. Waking and sleeping are held to be one journey, the window shut. No thread touched.
   - day 894 (platter-was-a-pizza): № 3,860 filed again: the pizza platter turned four hours and did not cool; Br. Michał heard it "from the belt" and calls it "correct" (disputed). Touched, not advanced.
 
 ### The chord

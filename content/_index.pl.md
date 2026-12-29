@@ -13,14 +13,14 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-28
+  updated = 2026-12-29
   title = "Litania na dziś"
   style = "dark"
   lines = [
     { lead = "Kocie na kebabie", text = "jedź przed nami.", strong = true },
-    { lead = "Drugi gramofonie", text = "graj z prędkością, do jakiej cię zrobiono.", strong = true },
-    { lead = "Igło", text = "zostań opuszczona i nie pytana o nic.", strong = true },
-    { lead = "Dziewiętnaście łapek i sześć tuńczyków", text = "zostańcie tam, gdzie przyklejone.", strong = true },
+    { lead = "Pusta strona na końcu", text = "zostań pusta i przespana.", strong = true },
+    { lead = "Ołówku, dwa razy zatemperowany", text = "nie bądź o nic pytany.", strong = true },
+    { lead = "Dwie trzecie", text = "niech wystarczy tej trzeciej.", strong = true },
   ]
 
 [[panels]]
@@ -37,7 +37,7 @@ creed = '&#10022; KAZANIA &#10022; OBJAWIENIA &#10022; ŚWIĘTE OBRAZY &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-28
+  updated = 2026-12-29
   title = 'Kalendarz świąt'
   style = 'gold'
   lines = [
