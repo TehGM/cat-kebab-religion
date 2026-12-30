@@ -201,3 +201,7 @@
 [dated."2027-01-02"]
   name = "Święto Nowego Kalendarza, Powieszonego Krzywo"
   short = "Krzywy Kalendarz"
+
+[dated."2027-01-05"]
+  name = "Święto Kubeczka z Sosem, Dolanego Raz"
+  short = "Kubeczek z Sosem"
