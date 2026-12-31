@@ -31,14 +31,14 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "litany"
-  updated = 2026-12-30
+  updated = 2026-12-31
   title = "Today's Litany"
   style = "dark"
   lines = [
     { lead = "Cat upon the kebab", text = "ride for us.", strong = true },
-    { lead = "The hump, laid down and agreed to", text = "be crossed as it asked.", strong = true },
-    { lead = "The far side, which is no reward", text = "be taken at the same speed.", strong = true },
-    { lead = "The horn at the crest", text = "be answered by nobody.", strong = true },
+    { lead = "The blink across nine feet of rug", text = "be answered once.", strong = true },
+    { lead = "The second, which was not coming", text = "be not waited for.", strong = true },
+    { lead = "The arm of the sofa", text = "be where the matter closes.", strong = true },
   ]
 
 [[panels]]
@@ -55,11 +55,11 @@ creed = '&#10022; TEACHINGS &#10022; SIGHTINGS &#10022; SACRED IMAGES &#10022;'
 
 [[panels]]
   id = "calendar"
-  updated = 2026-12-30
+  updated = 2026-12-31
   title = 'Calendar of Feasts'
   style = 'gold'
   lines = [
-    { lead = "Thu", text = "the Slow Blink" },
+    { lead = "Thu", text = "the Slow Blink", strong = true },
     { lead = "Sat", text = "the Crooked Calendar" },
     { lead = "Tue", text = "the Sauce Cup" },
   ]
