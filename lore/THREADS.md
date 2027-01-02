@@ -242,6 +242,7 @@ never is, it simply stays here.
 - day 975 (needle-down-on-cardboard): № 3,862, the second deck, record a cardboard scratching pad, needle already down; nineteen paw stickers and six tuna that nobody among the faithful applied (Br. Anselm). The Church had been calling the pizza deck "the deck" and has revised its notes. Only the residency thread touched.
 - day 978 (one-blink-across-the-room): the slow blink, received across nine feet of rug, is answered once and slowly and left where it landed; Sr. Rosalind waited eleven minutes for a second and now holds the wait to have been the only error. He was asleep on the sofa arm within the hour. A line was added to the margin of the reading-room copy. Only the slow blink (day 920) touched; no thread.
 - day 979 (the-pencil-is-not-renewed): a visitor gave Br. Anselm a box of twelve new pencils; he thanked them and put the box in the drawer, unopened and not thrown out, beside the old four-inch pencil that is sharpened only when blunt. The clerk entered "pencils, held" beside "buttons, not known".
+- day 980 (the-wrap-left-upside-down): in № 2210 the wrap that drifts upside down arrives at the same minute as the one the right way up; three brothers offered to turn it and were thanked, and the offer is entered in the Book under *kindly meant*.
 
 ## Newcomers
 
